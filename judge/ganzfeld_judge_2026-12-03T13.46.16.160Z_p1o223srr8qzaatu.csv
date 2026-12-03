@@ -1,0 +1,4 @@
+"rt","response","test_part","trial_type","trial_index","time_elapsed","internal_node_id","id","time","success","timeout","failed_images","failed_audio","failed_video"
+"6487322","{""subject"":""1_000004"",""videoSet"":""18"",""judge"":""Nicola""}","welcome","survey-text","0","6487267","0.0-0.0","p1o223srr8qzaatu","2026-12-03T13:46:16.160Z","","","","",""
+"","","","preload","1","6504717","0.0-1.0","p1o223srr8qzaatu","2026-12-03T13:46:16.160Z","true","false","[]","[]","[]"
+"347417","{""ClipC"":""10"",""ClipA"":""88"",""ClipB"":""43"",""ClipD"":""60""}","videoRating","survey-html-form","2","6852132","0.0-2.0-0.0","p1o223srr8qzaatu","2026-12-03T13:46:16.160Z","","","","",""
