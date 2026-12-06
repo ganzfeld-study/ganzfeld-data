@@ -1,0 +1,4 @@
+"rt","response","test_part","trial_type","trial_index","time_elapsed","internal_node_id","id","time","success","timeout","failed_images","failed_audio","failed_video"
+"33256","{""subject"":""4_000003"",""videoSet"":""3"",""judge"":""andergast""}","welcome","survey-text","0","33278","0.0-0.0","1os533r4r70tf6jb","2026-12-06T17:36:41.120Z","","","","",""
+"","","","preload","1","53043","0.0-1.0","1os533r4r70tf6jb","2026-12-06T17:36:41.120Z","true","false","[]","[]","[]"
+"615002","{""ClipD"":""91"",""ClipC"":""22"",""ClipB"":""2"",""ClipA"":""18""}","videoRating","survey-html-form","2","668045","0.0-2.0-0.0","1os533r4r70tf6jb","2026-12-06T17:36:41.120Z","","","","",""
