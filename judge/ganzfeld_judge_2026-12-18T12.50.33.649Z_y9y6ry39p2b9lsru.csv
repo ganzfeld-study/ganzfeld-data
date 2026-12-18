@@ -1,0 +1,4 @@
+"rt","response","test_part","trial_type","trial_index","time_elapsed","internal_node_id","id","time","success","timeout","failed_images","failed_audio","failed_video"
+"399220","{""subject"":""6_zjd433"",""videoSet"":""10"",""judge"":""Antonia Stoll""}","welcome","survey-text","0","399233","0.0-0.0","y9y6ry39p2b9lsru","2026-12-18T12:50:33.649Z","","","","",""
+"","","","preload","1","405685","0.0-1.0","y9y6ry39p2b9lsru","2026-12-18T12:50:33.649Z","true","false","[]","[]","[]"
+"1388462","{""ClipB"":""25"",""ClipD"":""15"",""ClipC"":""22"",""ClipA"":""7""}","videoRating","survey-html-form","2","1794153","0.0-2.0-0.0","y9y6ry39p2b9lsru","2026-12-18T12:50:33.649Z","","","","",""
