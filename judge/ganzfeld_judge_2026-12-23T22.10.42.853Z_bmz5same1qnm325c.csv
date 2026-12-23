@@ -1,0 +1,4 @@
+"rt","response","test_part","trial_type","trial_index","time_elapsed","internal_node_id","id","time","success","timeout","failed_images","failed_audio","failed_video"
+"14117","{""subject"":""xnmtk7 "",""videoSet"":""16"",""judge"":""Sophia Saad""}","welcome","survey-text","0","14135","0.0-0.0","bmz5same1qnm325c","2026-12-23T22:10:42.853Z","","","","",""
+"","","","preload","1","17746","0.0-1.0","bmz5same1qnm325c","2026-12-23T22:10:42.853Z","true","false","[]","[]","[]"
+"221325","{""ClipA"":""5"",""ClipB"":""3"",""ClipD"":""0"",""ClipC"":""100""}","videoRating","survey-html-form","2","239077","0.0-2.0-0.0","bmz5same1qnm325c","2026-12-23T22:10:42.853Z","","","","",""
